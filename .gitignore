@@ -1,0 +1,23 @@
+.anchor
+.DS_Store
+target
+**/*.rs.bk
+node_modules
+test-ledger
+.yarn
+.DS_Storetarget/
+node_modules/
+.env
+.DS_Store
+
+# Anchor / Solana
+.anchor/
+.cache/
+dist/
+test-ledger/
+
+# Rust
+Cargo.lock
+
+# OS
+Thumbs.db
